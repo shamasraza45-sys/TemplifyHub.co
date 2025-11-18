@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Tags -->
+    <title>Professional Business Website Template - All-in-One Solution</title>
+    <meta name="description" content="Complete business website template with services, portfolio, team, and contact sections. Responsive design with crypto payment integration.">
+    <meta name="keywords" content="business website template, corporate template, professional website, crypto payment integration">
+    
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #64748b;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #94a3b8;
+        }
+        
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        }
+        
+        body { 
+            font-family: 'Inter', 'Arial', sans-serif; 
+            line-height: 1.6;
+            color: var(--dark);
+            background: white;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-cta {
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        
+        .nav-cta:hover {
+            background: var(--primary-dark);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 12rem 0 6rem;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: var(--accent);
+            color: var(--dark);
+        }
+        
+        .btn-primary:hover {
+            background: #eab308;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 6rem 0;
+            background: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--secondary);
+            max-width: 600px;
+            margin: 0 auto 4rem;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            color: white;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .feature-card p {
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 6rem 0;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-image {
+            height: 200px;
+            background: linear-gradient(45deg, var(--primary), var(--primary-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .service-content {
+            padding: 2rem;
+        }
+        
+        .service-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        
+        .service-content p {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        /* Payment Section */
+        .payment-section {
+            padding: 6rem 0;
+            background: var(--light);
+        }
+        
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .payment-method {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        .payment-method h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .crypto-address {
+            background: var(--light);
+            padding: 1.2rem;
+            border-radius: 8px;
+            border: 2px dashed var(--gray);
+            margin: 1.5rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            word-break: break-all;
+            line-height: 1.4;
+        }
+        
+        .copy-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        
+        .copy-btn:hover {
+            background: var(--primary-dark);
+        }
+        
+        .payment-info {
+            background: #e7f3ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+        }
+        
+        .payment-info h4 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 6rem 0;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .footer-column a {
+            color: var(--gray);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            color: var(--gray);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">BusinessPro</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#services">Services</a>
+                <a href="#payment">Payment</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#payment" class="nav-cta">Buy Template</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Professional Business Website Template</h1>
+            <p>Complete all-in-one solution for your business. Fully responsive, SEO optimized, and ready to customize.</p>
+            <div class="hero-buttons">
+                <a href="#payment" class="btn btn-primary">Buy Now - $149</a>
+                <a href="#features" class="btn btn-secondary">View Features</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Everything You Need</h2>
+            <p class="section-subtitle">This template includes all essential sections for a modern business website</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Fully Responsive</h3>
+                    <p>Looks perfect on all devices - desktop, tablet, and mobile</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Loading</h3>
+                    <p>Optimized for speed and performance with clean code</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>SEO Optimized</h3>
+                    <p>Built with best SEO practices to rank higher in search engines</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Easy to Customize</h3>
+                    <p>Well-documented code that's easy to modify and extend</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3>Professional Design</h3>
+                    <p>Modern, clean design that builds trust with your customers</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🛒</div>
+                    <h3>Crypto Payments</h3>
+                    <p>Integrated cryptocurrency payment system included</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Template Includes</h2>
+            <p class="section-subtitle">Complete set of pages and features for your business</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">Homepage Design</div>
+                    <div class="service-content">
+                        <h3>Modern Homepage</h3>
+                        <p>Eye-catching hero section, features, services, and call-to-action sections</p>
+                        <ul style="color: var(--secondary); margin-bottom: 1.5rem; padding-left: 1.2rem;">
+                            <li>Hero section with CTA</li>
+                            <li>Features showcase</li>
+                            <li>Services overview</li>
+                            <li>Testimonials section</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-image">About & Team Pages</div>
+                    <div class="service-content">
+                        <h3>Company Pages</h3>
+                        <p>Professional about us, team, and company history pages</p>
+                        <ul style="color: var(--secondary); margin-bottom: 1.5rem; padding-left: 1.2rem;">
+                            <li>About Us page</li>
+                            <li>Team members section</li>
+                            <li>Company timeline</li>
+                            <li>Values & mission</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-image">Services & Portfolio</div>
+                    <div class="service-content">
+                        <h3>Services & Work</h3>
+                        <p>Showcase your services and portfolio with modern layouts</p>
+                        <ul style="color: var(--secondary); margin-bottom: 1.5rem; padding-left: 1.2rem;">
+                            <li>Services listing</li>
+                            <li>Portfolio grid</li>
+                            <li>Project details</li>
+                            <li>Case studies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment">
+        <div class="container">
+            <h2 class="section-title">Buy This Template</h2>
+            <p class="section-subtitle">Instant delivery after payment. Accepting cryptocurrency payments.</p>
+            
+            <div class="payment-methods">
+                <!-- USDT Payment -->
+                <div class="payment-method">
+                    <h3>💳 Pay with USDT (TRC20)</h3>
+                    <p>Send <strong>$149 USD</strong> equivalent in USDT to:</p>
+                    
+                    <div class="crypto-address" id="usdt-address">
+                        TTKFcR749T1kzdUH4FPJpGChhrNPDsDrvA
+                    </div>
+                    
+                    <button class="copy-btn" onclick="copyAddress('usdt-address')">Copy USDT Address</button>
+                    
+                    <div class="payment-info">
+                        <h4>Payment Instructions:</h4>
+                        <p><strong>Amount:</strong> $149 USD ≈ 149 USDT</p>
+                        <p><strong>Network:</strong> TRON (TRC20) - USDT only</p>
+                        <p><strong>After Payment:</strong> Email transaction ID to payment@templifyhub.co</p>
+                    </div>
+                </div>
+
+                <!-- Bitcoin Payment -->
+                <div class="payment-method">
+                    <h3>₿ Pay with Bitcoin (BEP20)</h3>
+                    <p>Send <strong>$149 USD</strong> equivalent in BTC to:</p>
+                    
+                    <div class="crypto-address" id="btc-address">
+                        0x662f1af64d79a3bd9fceb6a905c9335ca9ea829e
+                    </div>
+                    
+                    <button class="copy-btn" onclick="copyAddress('btc-address')">Copy BTC Address</button>
+                    
+                    <div class="payment-info">
+                        <h4>Payment Instructions:</h4>
+                        <p><strong>Amount:</strong> $149 USD ≈ 0.0036 BTC</p>
+                        <p><strong>Network:</strong> BEP20 (Binance Smart Chain)</p>
+                        <p><strong>After Payment:</strong> Email transaction ID to payment@templifyhub.co</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Process -->
+            <div style="background: white; padding: 2.5rem; border-radius: 12px; margin-top: 3rem; text-align: center;">
+                <h3 style="margin-bottom: 1.5rem; color: var(--dark);">🚀 How to Get Your Template</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: left;">
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">1. Make Payment</h4>
+                        <p style="color: var(--secondary);">Send exact amount in USDT or Bitcoin to the address above</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">2. Email Confirmation</h4>
+                        <p style="color: var(--secondary);">Send transaction ID and your email to payment@templifyhub.co</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">3. Instant Delivery</h4>
+                        <p style="color: var(--secondary);">Receive template files within 1 hour via email</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary); margin-bottom: 0.5rem;">4. Start Customizing</h4>
+                        <p style="color: var(--secondary);">Download and customize for your business</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready to Launch Your Professional Website?</h2>
+            <p>Get this complete business template today and start growing your online presence.</p>
+            <div class="hero-buttons">
+                <a href="#payment" class="btn btn-primary">Buy Now - $149</a>
+                <a href="mailto:support@templifyhub.co" class="btn btn-secondary">Contact Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>TemplifyHub</h3>
+                    <p style="color: var(--gray); margin-bottom: 1rem;">Premium website templates with instant crypto payments.</p>
+                    <p style="color: var(--gray);">Accepting USDT & Bitcoin</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#services">Services</a>
+                    <a href="#payment">Payment</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <a href="mailto:payment@templifyhub.co">Payment Issues</a>
+                    <a href="mailto:support@templifyhub.co">Technical Support</a>
+                    <a href="mailto:contact@templifyhub.co">Custom Orders</a>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Payment Methods</h3>
+                    <a>USDT (TRC20)</a>
+                    <a>Bitcoin (BEP20)</a>
+                    <a>Instant Delivery</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 TemplifyHub.co - All rights reserved. Premium Business Website Templates.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Copy Address Function
+        function copyAddress(elementId) {
+            const addressElement = document.getElementById(elementId);
+            const address = addressElement.textContent;
+            
+            navigator.clipboard.writeText(address).then(function() {
+                const button = event.target;
+                const originalText = button.textContent;
+                button.textContent = 'Copied!';
+                button.style.background = 'var(--success)';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = 'var(--primary)';
+                }, 2000);
+            }).catch(function(err) {
+                console.error('Failed to copy: ', err);
+                alert('Failed to copy address. Please select and copy manually.');
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = 'white';
+                header.style.backdropFilter = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
